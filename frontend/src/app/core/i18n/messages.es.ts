@@ -55,7 +55,6 @@ export const es = {
   hero: {
     /** Llamada principal: el asistente con IA responde sobre el CV (HU-24). */
     askCta: 'Pregúntale a mi CV',
-    askHint: 'Un asistente con IA responde sobre mi experiencia',
     factsLabel: 'Datos clave',
     available: 'Disponible',
     contactCta: 'Contáctame en LinkedIn',

@@ -154,17 +154,6 @@
   animation: hero-fade-up 0.9s var(--ease-out) 0.55s both;
 }
 
-.hero__location {
-  margin: 0.75rem 0 0;
-  color: var(--color-on-night-muted);
-  font-size: 0.95rem;
-  animation: hero-fade-up 0.9s var(--ease-out) 0.65s both;
-}
-
-.hero__location span {
-  color: var(--color-teal);
-}
-
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
@@ -224,13 +213,6 @@
   letter-spacing: 0.05em;
 }
 
-.hero__ask-hint {
-  margin: 0.6rem 0 0;
-  color: var(--color-on-night-muted);
-  font-size: 0.9rem;
-  animation: hero-fade-up 0.9s var(--ease-out) 0.85s both;
-}
-
 .hero__cta:focus-visible,
 .hero__social-link:focus-visible {
   outline: 3px solid var(--color-teal);
@@ -285,11 +267,9 @@
   }
 
   .hero__headline,
-  .hero__ask-hint,
   .hero__facts,
   .hero__availability,
   .hero__companies,
-  .hero__location,
   .hero__actions,
   .hero__social,
   .hero__melody {

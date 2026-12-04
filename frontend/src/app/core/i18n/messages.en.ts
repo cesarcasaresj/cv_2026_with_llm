@@ -47,7 +47,6 @@ export const en: Messages = {
   },
   hero: {
     askCta: 'Ask my CV',
-    askHint: 'An AI assistant answers questions about my experience',
     factsLabel: 'Key facts',
     available: 'Available',
     contactCta: 'Contact me on LinkedIn',

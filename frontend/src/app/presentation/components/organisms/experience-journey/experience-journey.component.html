@@ -104,7 +104,6 @@
                 @let position = level.position;
                 <li #card class="journey__card" [class.journey__card--active]="$index === active()" [attr.data-level]="$index">
                   <article class="journey__article">
-                    <p class="journey__level-tag">{{ t().journey.hud(level.number, levels().length) }}</p>
                     <p class="journey__dates">
                       <time [attr.datetime]="position.startedOn">{{ toDate(position.startedOn) | date: t().experience.dateFormat : 'UTC' : lang() }}</time>
                       –
