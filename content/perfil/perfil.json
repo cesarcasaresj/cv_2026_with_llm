@@ -96,16 +96,18 @@
         "es": "Analista de Sistemas",
         "en": "Systems Analyst"
       },
+      "client": {
+        "es": "Movistar · teleconsulta",
+        "en": "Movistar · telehealth"
+      },
       "description": null,
       "highlights": {
         "es": [
-          "Desarrollé y refactoricé funcionalidades y bibliotecas con Vue, Node.js, PHP/Laravel, PostgreSQL y Redis.",
-          "Mejoré un 15 % la eficiencia del sistema optimizando el rendimiento.",
+          "Desarrollé la plataforma de teleconsulta de Movistar con Vue.js, PHP/Laravel, Node.js, PostgreSQL y Redis: funcionalidades nuevas, refactorización y bibliotecas compartidas.",
           "Lideré despliegues y migraciones de software con el mínimo tiempo de inactividad."
         ],
         "en": [
-          "Developed and refactored features and libraries with Vue, Node.js, PHP/Laravel, PostgreSQL and Redis.",
-          "Improved system efficiency by 15% through performance optimization.",
+          "Built Movistar’s telehealth platform with Vue.js, PHP/Laravel, Node.js, PostgreSQL and Redis: new features, refactoring and shared libraries.",
           "Led deployments and software migrations with minimal downtime."
         ]
       }
@@ -184,6 +186,7 @@
           "Standalone y zoneless",
           "SSR",
           "React",
+          "Vue.js",
           "TypeScript",
           "JavaScript (ES6+)",
           "RxJS",
@@ -268,6 +271,7 @@
           "Standalone & zoneless",
           "SSR",
           "React",
+          "Vue.js",
           "TypeScript",
           "JavaScript (ES6+)",
           "RxJS",
