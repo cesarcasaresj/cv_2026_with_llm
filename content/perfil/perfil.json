@@ -9,12 +9,12 @@
     "es": [
       "Frontend Engineer con más de 7 años construyendo aplicaciones web y móviles empresariales con Angular (v11–v23), React y TypeScript.",
       "Hoy estoy en Globant, en la plataforma de banca digital de BBVA Argentina (más de 400 000 clientes), integrando LLMs en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario.",
-      "Vengo de fintech, salud (Auna) y electrónica de consumo (Samsung). Uso a diario el desarrollo asistido por IA (GitHub Copilot, Claude). Inglés B2: trabajo cada día con equipos distribuidos, con horario compatible con EE. UU."
+      "Vengo de fintech, salud (Auna) y electrónica de consumo (Samsung). Inglés B2: trabajo cada día con equipos distribuidos, con horario compatible con EE. UU."
     ],
     "en": [
       "Frontend Engineer with 7+ years of experience building enterprise web and mobile applications with Angular (v11–v23), React and TypeScript.",
       "Currently at Globant on BBVA Argentina’s digital-banking platform (400K+ customers), integrating LLMs into production: AI chatbots, intelligent search and automated user actions.",
-      "Background across fintech, healthcare (Auna) and consumer electronics (Samsung). Daily user of AI-assisted development (GitHub Copilot, Claude). English B2, working daily with distributed teams, with US time-zone overlap."
+      "Background across fintech, healthcare (Auna) and consumer electronics (Samsung). English B2, working daily with distributed teams, with US time-zone overlap."
     ]
   },
   "experience": [
@@ -25,8 +25,8 @@
       "finishedOn": null,
       "scene": "tower",
       "title": {
-        "es": "Frontend Engineer (nivel Globant: Semi-Senior Advanced)",
-        "en": "Frontend Engineer (Globant level: Semi-Senior Advanced)"
+        "es": "Frontend Engineer",
+        "en": "Frontend Engineer"
       },
       "client": {
         "es": "BBVA Argentina (antes BBVA Francés) · banca digital",
@@ -39,7 +39,6 @@
           "Integré LLMs en funcionalidades en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario mediante tool/function calling.",
           "Reduje un 20 % los tiempos de entrega optimizando flujos de trabajo e infraestructura y adoptando un proceso más ágil alineado con el negocio, con menos carga para el equipo.",
           "Lideré a un equipo de desarrolladores en la implantación de Google Tag Manager y la analítica en varias aplicaciones.",
-          "Uso desarrollo asistido por IA (GitHub Copilot, Claude) para generar código, refactorizar y escribir pruebas.",
           "Mantuve las aplicaciones al día con el framework, de Angular v11 a v23.",
           "Construí apps móviles multiplataforma con NativeScript e interfaces responsive con React y Angular."
         ],
@@ -48,7 +47,6 @@
           "Integrated LLMs into production features: AI chatbots, intelligent search and automation of user actions via tool/function calling.",
           "Cut project delivery times by 20% by streamlining workflows, restructuring and optimizing infrastructure, and adopting a more agile delivery process aligned with business priorities — while reducing team workload.",
           "Led a team of developers implementing Google Tag Manager and analytics tracking across multiple applications.",
-          "Leverage AI-assisted development (GitHub Copilot, Claude) for code generation, refactoring and test writing.",
           "Maintained applications across Angular versions (v11 → v23), keeping them current with the framework.",
           "Built cross-platform mobile apps with NativeScript and responsive interfaces with React and Angular."
         ]
@@ -165,18 +163,20 @@
         "group": "IA y LLM",
         "items": [
           "Integración de LLMs",
+          "API de Claude (Anthropic)",
           "Chatbots con IA",
           "Búsqueda inteligente",
           "Tool/function calling",
-          "Prompt engineering",
-          "GitHub Copilot",
-          "Claude"
+          "Prompt engineering"
         ]
       },
       {
         "group": "Frontend",
         "items": [
           "Angular (v11–v23)",
+          "Signals",
+          "Standalone y zoneless",
+          "SSR",
           "React",
           "TypeScript",
           "JavaScript (ES6+)",
@@ -186,8 +186,16 @@
           "HTML5",
           "CSS3",
           "SCSS",
-          "Tailwind CSS",
-          "Bootstrap"
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "group": "Calidad y pruebas",
+        "items": [
+          "Vitest",
+          "Storybook",
+          "Accesibilidad (WCAG, axe)",
+          "Code review"
         ]
       },
       {
@@ -201,9 +209,8 @@
         "group": "Backend y datos",
         "items": [
           "Node.js",
-          "PHP",
-          "Laravel",
-          "Ruby on Rails",
+          "Express",
+          "OpenAPI",
           "PostgreSQL",
           "MySQL",
           "MongoDB",
@@ -215,6 +222,7 @@
         "items": [
           "Git",
           "Docker",
+          "CI/CD (GitHub Actions)",
           "Jenkins",
           "AWS",
           "Azure",
@@ -226,9 +234,9 @@
         "group": "Prácticas",
         "items": [
           "Clean Architecture",
+          "Atomic Design",
           "Diseño responsive",
-          "Agile/Scrum",
-          "Code review"
+          "Agile/Scrum"
         ]
       }
     ],
@@ -237,18 +245,20 @@
         "group": "AI & LLM",
         "items": [
           "LLM integration",
+          "Claude API (Anthropic)",
           "AI chatbots",
           "Intelligent search",
           "Tool/function calling",
-          "Prompt engineering",
-          "GitHub Copilot",
-          "Claude"
+          "Prompt engineering"
         ]
       },
       {
         "group": "Frontend",
         "items": [
           "Angular (v11–v23)",
+          "Signals",
+          "Standalone & zoneless",
+          "SSR",
           "React",
           "TypeScript",
           "JavaScript (ES6+)",
@@ -258,8 +268,16 @@
           "HTML5",
           "CSS3",
           "SCSS",
-          "Tailwind CSS",
-          "Bootstrap"
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "group": "Quality & testing",
+        "items": [
+          "Vitest",
+          "Storybook",
+          "Accessibility (WCAG, axe)",
+          "Code review"
         ]
       },
       {
@@ -273,9 +291,8 @@
         "group": "Backend & Data",
         "items": [
           "Node.js",
-          "PHP",
-          "Laravel",
-          "Ruby on Rails",
+          "Express",
+          "OpenAPI",
           "PostgreSQL",
           "MySQL",
           "MongoDB",
@@ -287,6 +304,7 @@
         "items": [
           "Git",
           "Docker",
+          "CI/CD (GitHub Actions)",
           "Jenkins",
           "AWS",
           "Azure",
@@ -298,9 +316,9 @@
         "group": "Practices",
         "items": [
           "Clean Architecture",
+          "Atomic Design",
           "Responsive Design",
-          "Agile/Scrum",
-          "Code Review"
+          "Agile/Scrum"
         ]
       }
     ]
