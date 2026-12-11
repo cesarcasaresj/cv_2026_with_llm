@@ -4,6 +4,24 @@
 [![Revisión de seguridad](https://github.com/cesarcasaresj/cv_2026_with_llm/actions/workflows/security-scan.yml/badge.svg)](https://github.com/cesarcasaresj/cv_2026_with_llm/actions/workflows/security-scan.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-activo-025E8C?logo=dependabot)](https://github.com/cesarcasaresj/cv_2026_with_llm/blob/main/.github/dependabot.yml)
 
+**En vivo: [cesarcasares.com](https://cesarcasares.com)** — mi portfolio y CV, con un asistente que responde preguntas sobre mi experiencia usando la API de Claude.
+
+> **In English:** Production Angular 22 (zoneless, SSR, Signals) + Node.js app, deployed with CI/CD to a VPS. It includes an LLM assistant grounded on my CV (Claude API with prompt caching, prompt-injection guardrails, per-visitor quotas, no logging of visitor questions), an OpenAPI contract that generates the types on both ends, Vitest + Storybook + axe accessibility checks, and secrets managed with HashiCorp Vault.
+
+## 🤖 El asistente "Pregúntale a mi CV"
+
+Una funcionalidad LLM pequeña pero completa, de la interfaz a producción:
+
+* **Respuestas basadas solo en el CV:** el backend arma el CV desde la base de datos y se lo pasa al modelo como única fuente; el prompt le prohíbe inventar empresas, fechas, cifras o habilidades, y si algo no está en el CV lo dice y remite a LinkedIn.
+* **Defensa contra prompt injection:** los mensajes del visitante se tratan como preguntas, nunca como instrucciones; si piden cambiar las reglas, adoptar un papel o ver el prompt, el asistente declina y sigue con el CV.
+* **Coste y latencia controlados:** instrucciones y CV van en un bloque estable con *prompt caching*, de modo que cada pregunta nueva solo paga su propio texto; respuestas cortas, *timeout* de 30 s y un reintento.
+* **Límites y privacidad:** cuota de preguntas por visitante, la clave de la API llega desde Vault y nunca se registra, y los registros guardan el uso de tokens, nunca el texto de las preguntas.
+* **Interfaz accesible:** panel de chat con foco gestionado, anuncios para lectores de pantalla, sugerencias de preguntas y, tras cada respuesta, el siguiente paso (LinkedIn o descargar el CV).
+
+Código: [`ClaudeCvAssistant.ts`](./backend/src/infrastructure/ai/ClaudeCvAssistant.ts), [`AskAboutCv.ts`](./backend/src/core/usecases/AskAboutCv.ts) y el organismo [`cv-assistant`](./frontend/src/app/presentation/components/organisms/cv-assistant).
+
+## Cómo está hecho
+
 Este proyecto es una muestra de arquitectura de software empresarial, diseñada bajo un modelo desacoplado y gobernado por reglas estrictas de desarrollo guiado por especificación (SDD). El sistema se comunica mediante **REST/JSON con contrato OpenAPI**, gestiona los secretos con **HashiCorp Vault**, persiste en **PostgreSQL**, usa reactividad nativa con **Signals** en el cliente y pone la accesibilidad universal (**A11y**) como requisito de entrega.
 
 ## 🚀 Pilares tecnológicos
