@@ -7,12 +7,12 @@
   },
   "about": {
     "es": [
-      "Frontend Engineer con más de 7 años construyendo aplicaciones web y móviles empresariales con Angular (v11–v23), React y TypeScript.",
+      "Frontend Engineer con más de 7 años construyendo aplicaciones web y móviles empresariales con Angular (v8–v22), React y TypeScript.",
       "Hoy estoy en Globant, en la plataforma de banca digital de BBVA Argentina (más de 400 000 clientes), integrando LLMs en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario.",
       "Vengo de fintech, salud (Auna) y electrónica de consumo (Samsung). Inglés B2: trabajo cada día con equipos distribuidos, con horario compatible con EE. UU."
     ],
     "en": [
-      "Frontend Engineer with 7+ years of experience building enterprise web and mobile applications with Angular (v11–v23), React and TypeScript.",
+      "Frontend Engineer with 7+ years of experience building enterprise web and mobile applications with Angular (v8–v22), React and TypeScript.",
       "Currently at Globant on BBVA Argentina’s digital-banking platform (400K+ customers), integrating LLMs into production: AI chatbots, intelligent search and automated user actions.",
       "Background across fintech, healthcare (Auna) and consumer electronics (Samsung). English B2, working daily with distributed teams, with US time-zone overlap."
     ]
@@ -39,7 +39,7 @@
           "Integré LLMs en funcionalidades en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario mediante tool/function calling.",
           "Reduje un 20 % los tiempos de entrega optimizando flujos de trabajo e infraestructura y adoptando un proceso más ágil alineado con el negocio, con menos carga para el equipo.",
           "Lideré a un equipo de desarrolladores en la implantación de Google Tag Manager y la analítica en varias aplicaciones.",
-          "Mantuve las aplicaciones al día con el framework, de Angular v11 a v23.",
+          "Actualicé las aplicaciones de Angular v8 a v22 sin dejar deuda técnica: optimicé y adapté la funcionalidad en cada salto para no romper nada en producción.",
           "Construí apps móviles multiplataforma con NativeScript e interfaces responsive con React y Angular."
         ],
         "en": [
@@ -47,7 +47,7 @@
           "Integrated LLMs into production features: AI chatbots, intelligent search and automation of user actions via tool/function calling.",
           "Cut project delivery times by 20% by streamlining workflows, restructuring and optimizing infrastructure, and adopting a more agile delivery process aligned with business priorities — while reducing team workload.",
           "Led a team of developers implementing Google Tag Manager and analytics tracking across multiple applications.",
-          "Maintained applications across Angular versions (v11 → v23), keeping them current with the framework.",
+          "Upgraded the applications from Angular v8 to v22 with no technical debt left behind, optimizing and adapting features at each step so nothing broke in production.",
           "Built cross-platform mobile apps with NativeScript and responsive interfaces with React and Angular."
         ]
       }
@@ -173,7 +173,7 @@
       {
         "group": "Frontend",
         "items": [
-          "Angular (v11–v23)",
+          "Angular (v8–v22)",
           "Signals",
           "Standalone y zoneless",
           "SSR",
@@ -255,7 +255,7 @@
       {
         "group": "Frontend",
         "items": [
-          "Angular (v11–v23)",
+          "Angular (v8–v22)",
           "Signals",
           "Standalone & zoneless",
           "SSR",
@@ -387,7 +387,7 @@
   },
   "coreSkills": {
     "es": [
-      "Angular (v11–v23)",
+      "Angular (v8–v22)",
       "TypeScript",
       "RxJS",
       "React",
@@ -395,7 +395,7 @@
       "Node.js"
     ],
     "en": [
-      "Angular (v11–v23)",
+      "Angular (v8–v22)",
       "TypeScript",
       "RxJS",
       "React",
