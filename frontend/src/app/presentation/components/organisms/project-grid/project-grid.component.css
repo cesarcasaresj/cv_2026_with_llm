@@ -186,3 +186,63 @@
     gap: 1.5rem;
   }
 }
+
+/* Proyecto destacado: con un solo repositorio, la tarjeta ocupa todo el ancho y se lee como un caso de estudio */
+.projects__grid--featured {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.project-card--featured {
+  gap: 1rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.project-card__eyebrow {
+  margin: 0;
+  color: var(--color-accent);
+  font: 700 0.8rem/1.2 var(--font-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.project-card--featured .project-card__title {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.project-card--featured .project-card__description {
+  max-width: 65ch;
+  font-size: 1.05rem;
+  -webkit-line-clamp: unset;
+}
+
+/* Por encima del enlace que cubre la tarjeta; mínimo de 44 px para el dedo */
+.project-card__actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.5rem 0 0;
+}
+
+.project-card__action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--color-text);
+  border-radius: 999px;
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-card__action--primary {
+  background: var(--color-text);
+  color: var(--color-background);
+}
+
+.project-card__action:focus-visible {
+  outline: 3px solid var(--color-link);
+  outline-offset: 3px;
+}

@@ -82,7 +82,8 @@ export class PortfolioPageComponent {
       }
       const description = `${profile.headline}. ${seo.homeDescription}`.slice(0, 160);
       this.seo.setPortfolio(
-        { title: profile.name, description, path: '/' },
+        // "Cesar Casares · Senior Frontend Engineer": el rol en la pestaña, en Google y al compartir
+        { title: `${profile.name} · ${profile.headline.split(' · ')[0]}`, description, path: '/' },
         {
           name: profile.name,
           headline: profile.headline,

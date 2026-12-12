@@ -22,11 +22,16 @@
     }
     @default {
       @if (projects()?.length) {
-        <ul class="projects__grid">
+        <!-- Con un solo proyecto, tarjeta destacada a lo ancho en lugar de una tarjeta pequeña en una sección vacía -->
+        @let featured = projects()!.length === 1;
+        <ul class="projects__grid" [class.projects__grid--featured]="featured">
           @for (project of projects(); track project.url) {
             <li class="projects__cell" appReveal [revealDelay]="($index % 3) * 110">
-              <article class="project-card" appTilt>
+              <article class="project-card" [class.project-card--featured]="featured" appTilt>
                 <span class="project-card__glare" aria-hidden="true"></span>
+                @if (featured) {
+                  <p class="project-card__eyebrow">{{ t().projects.featured }}</p>
+                }
                 <h3 class="project-card__title">
                   <a class="project-card__link" [href]="project.url">{{ displayName(project.name) }}</a>
                 </h3>
@@ -55,7 +60,18 @@
                   <span>{{ t().projects.updated }} <time [attr.datetime]="project.pushedAt">{{ updatedAgo(project.pushedAt, lang(), t().projects.justNow) }}</time></span>
                 </p>
 
-                @if (project.homepage) {
+                @if (featured) {
+                  <p class="project-card__actions">
+                    <a class="project-card__action project-card__action--primary" [href]="project.url">
+                      {{ t().projects.viewCode }}<span class="cdk-visually-hidden">{{ t().projects.demoOf(displayName(project.name)) }}</span>
+                    </a>
+                    @if (project.homepage) {
+                      <a class="project-card__action" [href]="project.homepage">
+                        {{ t().projects.demo }}<span class="cdk-visually-hidden">{{ t().projects.demoOf(displayName(project.name)) }}</span>
+                      </a>
+                    }
+                  </p>
+                } @else if (project.homepage) {
                   <a class="project-card__demo" [href]="project.homepage">
                     {{ t().projects.demo }}<span class="cdk-visually-hidden">{{ t().projects.demoOf(displayName(project.name)) }}</span>
                   </a>

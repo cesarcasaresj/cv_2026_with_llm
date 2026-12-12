@@ -200,6 +200,8 @@ export const es = {
     updated: 'Actualizado',
     justNow: 'ahora mismo',
     demo: 'Ver demo',
+    featured: 'Proyecto destacado',
+    viewCode: 'Ver código en GitHub',
     demoOf: (name: string) => ` de ${name}`,
     all: 'Todos mis repositorios en GitHub →',
     empty: 'Todavía no hay proyectos públicos.',
@@ -344,6 +346,7 @@ export const es = {
   seo: {
     locale: 'es_ES',
     homeTitle: 'Inicio',
+    shareImageAlt: 'Cesar Casares, Senior Frontend Engineer: Angular, TypeScript e integración de IA/LLM.',
     homeDescription: 'Portafolio: experiencia, proyectos de GitHub, publicaciones recientes y blog técnico.',
   },
 };
