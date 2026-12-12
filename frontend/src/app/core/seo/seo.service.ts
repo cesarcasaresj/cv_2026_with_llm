@@ -9,6 +9,9 @@ type ArticleDetail = components['schemas']['ArticleDetail'];
 /** Nombre del sitio: la marca de la cabecera y el final de cada <title>. */
 export const SITE_NAME = 'Cesar Casares';
 
+/** Imagen al compartir cualquier página sin portada propia (LinkedIn, X, WhatsApp…): 1200 × 627. */
+export const SHARE_IMAGE = { path: '/og/cesar-casares.jpg', width: 1200, height: 627 };
+
 /**
  * Origen público del sitio para las URLs absolutas (canonical, og:url, og:image).
  * Por defecto, el origen de la página; el servidor SSR lo fija con PUBLIC_SITE_URL (app.config.server.ts).
@@ -19,7 +22,7 @@ export const SITE_URL = new InjectionToken<string>('SITE_URL', {
 });
 
 export interface PageSeo {
-  /** Título sin el nombre del sitio: el servicio añade " · Cesar Casares" (salvo si el título ya es ese nombre). */
+  /** Título sin el nombre del sitio: el servicio añade " · Cesar Casares" (salvo si el título ya empieza por ese nombre). */
   title: string;
   description: string;
   /** Ruta de la página, por ejemplo "/" o "/articulos/mi-articulo". */
@@ -56,7 +59,14 @@ export class SeoService {
     this.setJsonLd(JSON_LD_ARTICLE, null);
     this.setJsonLd(JSON_LD_PERSON, null);
     this.setCommon(page, 'website');
-    this.meta.updateTag({ name: 'twitter:card', content: 'summary' });
+    // Tarjeta grande con la imagen del sitio: así se ve el enlace al pegarlo en LinkedIn
+    const image = this.absolute(SHARE_IMAGE.path);
+    this.meta.updateTag({ name: 'twitter:card', content: 'summary_large_image' });
+    this.meta.updateTag({ property: 'og:image', content: image });
+    this.meta.updateTag({ property: 'og:image:width', content: String(SHARE_IMAGE.width) });
+    this.meta.updateTag({ property: 'og:image:height', content: String(SHARE_IMAGE.height) });
+    this.meta.updateTag({ property: 'og:image:alt', content: this.i18n.t().seo.shareImageAlt });
+    this.meta.updateTag({ name: 'twitter:image', content: image });
   }
 
   /** Portada: página normal más los datos estructurados de la persona (schema.org Person). */
@@ -114,7 +124,7 @@ export class SeoService {
   }
 
   private setCommon(page: PageSeo, type: 'website' | 'article'): void {
-    const fullTitle = page.title === SITE_NAME ? SITE_NAME : `${page.title} · ${SITE_NAME}`;
+    const fullTitle = page.title.startsWith(SITE_NAME) ? page.title : `${page.title} · ${SITE_NAME}`;
     const url = this.absolute(page.path);
 
     this.title.setTitle(fullTitle);
@@ -138,6 +148,8 @@ export class SeoService {
     for (const selector of [
       'property="og:image"',
       'property="og:image:alt"',
+      'property="og:image:width"',
+      'property="og:image:height"',
       'name="twitter:image"',
       'property="article:published_time"',
       'property="article:modified_time"',

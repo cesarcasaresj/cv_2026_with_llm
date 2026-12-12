@@ -24,7 +24,7 @@ import { CvAssistantComponent } from '../components/organisms/cv-assistant/cv-as
         (openChange)="open.set($event)"
         (asked)="ask($event)"
         (restarted)="restart()"
-        [hideLauncher]="ui.heroButtonVisible()"
+        [hideLauncher]="ui.heroButtonVisible() || scrollingDown()"
         [linkedinUrl]="linkedinUrl()"
       />
     }
@@ -46,6 +46,8 @@ export class CvAssistantHostComponent {
   protected readonly messages = signal<AssistantMessage[]>([]);
   protected readonly pending = signal(false);
   protected readonly error = signal<string | null>(null);
+  /** En móvil, mientras se baja leyendo: el botón flotante se aparta para no tapar el texto. */
+  protected readonly scrollingDown = signal(false);
   protected readonly remaining = computed(
     () => MAX_QUESTIONS - this.messages().filter((message) => message.role === 'user').length,
   );
@@ -59,6 +61,18 @@ export class CvAssistantHostComponent {
         error: () => this.available.set(false),
       });
       destroyRef.onDestroy(() => subscription.unsubscribe());
+
+      // Patrón habitual en móvil: al bajar se esconde, al subir (o arriba del todo) vuelve
+      const narrow = window.matchMedia('(max-width: 47.99rem)');
+      let lastY = window.scrollY;
+      const onScroll = () => {
+        const y = window.scrollY;
+        if (Math.abs(y - lastY) < 8) return;
+        this.scrollingDown.set(narrow.matches && y > lastY && y > 120);
+        lastY = y;
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      destroyRef.onDestroy(() => window.removeEventListener('scroll', onScroll));
     });
   }
 

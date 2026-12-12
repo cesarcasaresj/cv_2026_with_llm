@@ -186,6 +186,8 @@ export const en: Messages = {
     updated: 'Updated',
     justNow: 'just now',
     demo: 'View demo',
+    featured: 'Featured project',
+    viewCode: 'View code on GitHub',
     demoOf: (name: string) => ` of ${name}`,
     all: 'All my repositories on GitHub →',
     empty: 'No public projects yet.',
@@ -329,6 +331,7 @@ export const en: Messages = {
   seo: {
     locale: 'en_US',
     homeTitle: 'Home',
+    shareImageAlt: 'Cesar Casares, Senior Frontend Engineer: Angular, TypeScript and AI/LLM integration.',
     homeDescription: 'Portfolio: experience, GitHub projects, recent posts and a technical blog.',
   },
 };
