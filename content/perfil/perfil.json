@@ -7,13 +7,13 @@
   },
   "about": {
     "es": [
-      "Frontend Engineer con más de 7 años construyendo aplicaciones web y móviles empresariales con Angular (v11–v23), React y TypeScript.",
-      "Hoy estoy en Globant, en la plataforma de banca digital de BBVA Argentina (más de 400 000 clientes), integrando LLMs en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario.",
+      "Frontend Engineer con más de 7 años construyendo aplicaciones web y móviles empresariales con Angular (v8–v22), React y TypeScript.",
+      "Hoy estoy en Globant, en la plataforma de banca digital de BBVA Argentina (más de 400 000 clientes), integrando LLMs (Gemini) en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario.",
       "Vengo de fintech, salud (Auna) y electrónica de consumo (Samsung). Inglés B2: trabajo cada día con equipos distribuidos, con horario compatible con EE. UU."
     ],
     "en": [
-      "Frontend Engineer with 7+ years of experience building enterprise web and mobile applications with Angular (v11–v23), React and TypeScript.",
-      "Currently at Globant on BBVA Argentina’s digital-banking platform (400K+ customers), integrating LLMs into production: AI chatbots, intelligent search and automated user actions.",
+      "Frontend Engineer with 7+ years of experience building enterprise web and mobile applications with Angular (v8–v22), React and TypeScript.",
+      "Currently at Globant on BBVA Argentina’s digital-banking platform (400K+ customers), integrating LLMs (Gemini) into production: AI chatbots, intelligent search and automated user actions.",
       "Background across fintech, healthcare (Auna) and consumer electronics (Samsung). English B2, working daily with distributed teams, with US time-zone overlap."
     ]
   },
@@ -36,18 +36,22 @@
       "highlights": {
         "es": [
           "Desarrollo funcionalidades de la plataforma de banca digital de BBVA Argentina con Angular, TypeScript y RxJS, para más de 400 000 clientes.",
-          "Integré LLMs en funcionalidades en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario mediante tool/function calling.",
-          "Reduje un 20 % los tiempos de entrega optimizando flujos de trabajo e infraestructura y adoptando un proceso más ágil alineado con el negocio, con menos carga para el equipo.",
+          "Aumenté entre un 20 y un 30 % el ritmo de entrega de funcionalidades con componentes reutilizables, la limpieza de deuda técnica al actualizar Angular y un mejor refinamiento con negocio y QA, con menos retrabajo.",
+          "Reduje un 30 % el tiempo de resolución de los bugs de prioridad alta.",
+          "Integré LLMs (Gemini, de Google) en funcionalidades en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario mediante tool/function calling.",
+          "Aplico Spec-Driven Development: escribo la especificación y los criterios de aceptación antes del código, desarrollo con agentes de IA (GitHub Copilot, Gemini, Claude) guiados por esas specs y las reglas del proyecto, y derivo las pruebas de los criterios.",
           "Lideré a un equipo de desarrolladores en la implantación de Google Tag Manager y la analítica en varias aplicaciones.",
-          "Mantuve las aplicaciones al día con el framework, de Angular v11 a v23.",
+          "Actualicé las aplicaciones de Angular v8 a v22 sin dejar deuda técnica: optimicé y adapté la funcionalidad en cada salto para no romper nada en producción.",
           "Construí apps móviles multiplataforma con NativeScript e interfaces responsive con React y Angular."
         ],
         "en": [
           "Develop features for BBVA Argentina’s digital-banking platform with Angular, TypeScript and RxJS, serving 400K+ customers.",
-          "Integrated LLMs into production features: AI chatbots, intelligent search and automation of user actions via tool/function calling.",
-          "Cut project delivery times by 20% by streamlining workflows, restructuring and optimizing infrastructure, and adopting a more agile delivery process aligned with business priorities — while reducing team workload.",
+          "Increased feature delivery throughput by 20–30% through reusable components, paying down technical debt during Angular upgrades, and tighter refinement with business and QA that cut rework.",
+          "Cut resolution time for high-priority bugs by 30%.",
+          "Integrated LLMs (Google Gemini) into production features: AI chatbots, intelligent search and automation of user actions via tool/function calling.",
+          "Apply Spec-Driven Development: write the spec and acceptance criteria before the code, build with AI agents (GitHub Copilot, Gemini, Claude) guided by those specs and project rules, and derive the tests from the criteria.",
           "Led a team of developers implementing Google Tag Manager and analytics tracking across multiple applications.",
-          "Maintained applications across Angular versions (v11 → v23), keeping them current with the framework.",
+          "Upgraded the applications from Angular v8 to v22 with no technical debt left behind, optimizing and adapting features at each step so nothing broke in production.",
           "Built cross-platform mobile apps with NativeScript and responsive interfaces with React and Angular."
         ]
       }
@@ -92,16 +96,18 @@
         "es": "Analista de Sistemas",
         "en": "Systems Analyst"
       },
+      "client": {
+        "es": "Movistar · teleconsulta",
+        "en": "Movistar · telehealth"
+      },
       "description": null,
       "highlights": {
         "es": [
-          "Desarrollé y refactoricé funcionalidades y bibliotecas con Vue, Node.js, PHP/Laravel, PostgreSQL y Redis.",
-          "Mejoré un 15 % la eficiencia del sistema optimizando el rendimiento.",
+          "Desarrollé la plataforma de teleconsulta de Movistar con Vue.js, PHP/Laravel, Node.js, PostgreSQL y Redis: funcionalidades nuevas, refactorización y bibliotecas compartidas.",
           "Lideré despliegues y migraciones de software con el mínimo tiempo de inactividad."
         ],
         "en": [
-          "Developed and refactored features and libraries with Vue, Node.js, PHP/Laravel, PostgreSQL and Redis.",
-          "Improved system efficiency by 15% through performance optimization.",
+          "Built Movistar’s telehealth platform with Vue.js, PHP/Laravel, Node.js, PostgreSQL and Redis: new features, refactoring and shared libraries.",
           "Led deployments and software migrations with minimal downtime."
         ]
       }
@@ -164,20 +170,23 @@
         "items": [
           "Integración de LLMs",
           "API de Claude (Anthropic)",
+          "Gemini (Google)",
           "Chatbots con IA",
           "Búsqueda inteligente",
           "Tool/function calling",
-          "Prompt engineering"
+          "Prompt engineering",
+          "Spec-Driven Development (SDD)"
         ]
       },
       {
         "group": "Frontend",
         "items": [
-          "Angular (v11–v23)",
+          "Angular (v8–v22)",
           "Signals",
           "Standalone y zoneless",
           "SSR",
           "React",
+          "Vue.js",
           "TypeScript",
           "JavaScript (ES6+)",
           "RxJS",
@@ -246,20 +255,23 @@
         "items": [
           "LLM integration",
           "Claude API (Anthropic)",
+          "Gemini (Google)",
           "AI chatbots",
           "Intelligent search",
           "Tool/function calling",
-          "Prompt engineering"
+          "Prompt engineering",
+          "Spec-Driven Development (SDD)"
         ]
       },
       {
         "group": "Frontend",
         "items": [
-          "Angular (v11–v23)",
+          "Angular (v8–v22)",
           "Signals",
           "Standalone & zoneless",
           "SSR",
           "React",
+          "Vue.js",
           "TypeScript",
           "JavaScript (ES6+)",
           "RxJS",
@@ -387,7 +399,7 @@
   },
   "coreSkills": {
     "es": [
-      "Angular (v11–v23)",
+      "Angular (v8–v22)",
       "TypeScript",
       "RxJS",
       "React",
@@ -395,7 +407,7 @@
       "Node.js"
     ],
     "en": [
-      "Angular (v11–v23)",
+      "Angular (v8–v22)",
       "TypeScript",
       "RxJS",
       "React",
