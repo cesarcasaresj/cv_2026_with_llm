@@ -2,17 +2,17 @@
   "name": "Cesar Casares",
   "location": "Lima, Perú",
   "headline": {
-    "es": "Senior Frontend Engineer · Angular · TypeScript · Integración de IA/LLM",
-    "en": "Senior Frontend Engineer · Angular · TypeScript · AI/LLM Integration"
+    "es": "Senior Frontend Engineer · Angular · TypeScript · Integración de IA/LLM · Fintech",
+    "en": "Senior Frontend Engineer · Angular · TypeScript · AI/LLM Integration · Fintech"
   },
   "about": {
     "es": [
-      "Frontend Engineer con más de 7 años construyendo aplicaciones web y móviles empresariales con Angular (v8–v22), React y TypeScript.",
+      "Senior Frontend Engineer con 8 años de experiencia construyendo aplicaciones web y móviles empresariales con Angular (v8–v22), React y TypeScript.",
       "Hoy estoy en Globant, en la plataforma de banca digital de BBVA Argentina (más de 400 000 clientes), integrando LLMs (Gemini) en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario.",
       "Vengo de fintech, salud (Auna) y electrónica de consumo (Samsung). Inglés B2: trabajo cada día con equipos distribuidos, con horario compatible con EE. UU."
     ],
     "en": [
-      "Frontend Engineer with 7+ years of experience building enterprise web and mobile applications with Angular (v8–v22), React and TypeScript.",
+      "Senior Frontend Engineer with 8 years of experience building enterprise web and mobile applications with Angular (v8–v22), React and TypeScript.",
       "Currently at Globant on BBVA Argentina’s digital-banking platform (400K+ customers), integrating LLMs (Gemini) into production: AI chatbots, intelligent search and automated user actions.",
       "Background across fintech, healthcare (Auna) and consumer electronics (Samsung). English B2, working daily with distributed teams, with US time-zone overlap."
     ]
@@ -35,23 +35,23 @@
       "description": null,
       "highlights": {
         "es": [
+          "Integré LLMs (Gemini, de Google) en funcionalidades en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario mediante tool/function calling.",
           "Desarrollo funcionalidades de la plataforma de banca digital de BBVA Argentina con Angular, TypeScript y RxJS, para más de 400 000 clientes.",
           "Aumenté entre un 20 y un 30 % el ritmo de entrega de funcionalidades con componentes reutilizables, la limpieza de deuda técnica al actualizar Angular y un mejor refinamiento con negocio y QA, con menos retrabajo.",
           "Reduje un 30 % el tiempo de resolución de los bugs de prioridad alta.",
-          "Integré LLMs (Gemini, de Google) en funcionalidades en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario mediante tool/function calling.",
           "Aplico Spec-Driven Development: escribo la especificación y los criterios de aceptación antes del código, desarrollo con agentes de IA (GitHub Copilot, Gemini, Claude) guiados por esas specs y las reglas del proyecto, y derivo las pruebas de los criterios.",
-          "Lideré a un equipo de desarrolladores en la implantación de Google Tag Manager y la analítica en varias aplicaciones.",
-          "Actualicé las aplicaciones de Angular v8 a v22 sin dejar deuda técnica: optimicé y adapté la funcionalidad en cada salto para no romper nada en producción.",
+          "Lideré a un equipo de más de 7 desarrolladores en la implantación de Google Tag Manager y la analítica en varias aplicaciones.",
+          "Actualicé las aplicaciones de Angular v8 a v22 (14 versiones mayores) sin dejar deuda técnica: optimicé y adapté la funcionalidad en cada salto para no romper nada en producción.",
           "Construí apps móviles multiplataforma con NativeScript e interfaces responsive con React y Angular."
         ],
         "en": [
+          "Integrated LLMs (Google Gemini) into production features: AI chatbots, intelligent search and automation of user actions via tool/function calling.",
           "Develop features for BBVA Argentina’s digital-banking platform with Angular, TypeScript and RxJS, serving 400K+ customers.",
           "Increased feature delivery throughput by 20–30% through reusable components, paying down technical debt during Angular upgrades, and tighter refinement with business and QA that cut rework.",
           "Cut resolution time for high-priority bugs by 30%.",
-          "Integrated LLMs (Google Gemini) into production features: AI chatbots, intelligent search and automation of user actions via tool/function calling.",
           "Apply Spec-Driven Development: write the spec and acceptance criteria before the code, build with AI agents (GitHub Copilot, Gemini, Claude) guided by those specs and project rules, and derive the tests from the criteria.",
-          "Led a team of developers implementing Google Tag Manager and analytics tracking across multiple applications.",
-          "Upgraded the applications from Angular v8 to v22 with no technical debt left behind, optimizing and adapting features at each step so nothing broke in production.",
+          "Led a team of 7+ developers implementing Google Tag Manager and analytics tracking across multiple applications.",
+          "Upgraded the applications from Angular v8 to v22 (14 major versions) with no technical debt left behind, optimizing and adapting features at each step so nothing broke in production.",
           "Built cross-platform mobile apps with NativeScript and responsive interfaces with React and Angular."
         ]
       }
@@ -100,7 +100,10 @@
         "es": "Movistar · teleconsulta",
         "en": "Movistar · telehealth"
       },
-      "description": null,
+      "description": {
+        "es": "Contrato en paralelo a Humantech.",
+        "en": "Part-time contract, in parallel with Humantech."
+      },
       "highlights": {
         "es": [
           "Desarrollé la plataforma de teleconsulta de Movistar con Vue.js, PHP/Laravel, Node.js, PostgreSQL y Redis: funcionalidades nuevas, refactorización y bibliotecas compartidas.",
@@ -201,6 +204,9 @@
       {
         "group": "Calidad y pruebas",
         "items": [
+          "Jasmine",
+          "Karma",
+          "Jest",
           "Vitest",
           "Storybook",
           "Accesibilidad (WCAG, axe)",
@@ -220,10 +226,7 @@
           "Node.js",
           "Express",
           "OpenAPI",
-          "PostgreSQL",
-          "MySQL",
-          "MongoDB",
-          "Redis"
+          "PostgreSQL"
         ]
       },
       {
@@ -286,6 +289,9 @@
       {
         "group": "Quality & testing",
         "items": [
+          "Jasmine",
+          "Karma",
+          "Jest",
           "Vitest",
           "Storybook",
           "Accessibility (WCAG, axe)",
@@ -305,10 +311,7 @@
           "Node.js",
           "Express",
           "OpenAPI",
-          "PostgreSQL",
-          "MySQL",
-          "MongoDB",
-          "Redis"
+          "PostgreSQL"
         ]
       },
       {
@@ -383,14 +386,14 @@
   },
   "facts": {
     "es": [
-      "7+ años en frontend",
-      "Banca digital BBVA · 400 000+ clientes",
-      "LLMs en producción"
+      "8 años de experiencia",
+      "Banca digital BBVA · 400 000+ clientes",
+      "Gemini en producción"
     ],
     "en": [
-      "7+ years in frontend",
+      "8 years of experience",
       "BBVA digital banking · 400K+ customers",
-      "LLMs in production"
+      "Gemini in production"
     ]
   },
   "availability": {
@@ -404,7 +407,7 @@
       "RxJS",
       "React",
       "Integración de LLMs",
-      "Node.js"
+      "Signals"
     ],
     "en": [
       "Angular (v8–v22)",
@@ -412,7 +415,7 @@
       "RxJS",
       "React",
       "LLM integration",
-      "Node.js"
+      "Signals"
     ]
   }
 }
