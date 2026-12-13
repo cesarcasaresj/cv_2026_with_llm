@@ -19,7 +19,10 @@
 //   "languages": { "es": [{ "name": "Inglés", "level": "B2" }], "en": […] },
 //   "facts":     { "es": ["7+ años", …], "en": ["7+ years", …] },   ← datos clave del inicio, opcionales (HU-28)
 //   "availability": { "es": "Remoto LATAM · …", "en": "Remote LATAM · …" },  ← opcional
-//   "coreSkills": { "es": ["Angular", …], "en": ["Angular", …] }   ← stack principal, opcional (HU-29)
+//   "coreSkills": { "es": ["Angular", …], "en": ["Angular", …] },  ← stack principal, opcional (HU-29)
+//   "openTo":     { "es": ["Full-time remoto", …], "en": […] },     ← para qué está disponible, opcional (HU-30)
+//   "caseStudies": { "es": [{ "title": "…", "context": "…", "problem": "…", "action": "…", "result": "…",
+//                             "stack": ["Angular", …] }], "en": […] }   ← casos destacados, opcionales (HU-30)
 // }
 // "en" es opcional en cada texto: si falta, la portada en inglés muestra el español.
 
@@ -185,6 +188,15 @@ export function readProfileFile(data: unknown): ProfileFileResult {
           ? null
           : text(pick('availability'), `availability.${lang}`, { max: 160 }),
       coreSkills: pick('coreSkills') === undefined || pick('coreSkills') === null ? [] : textList(pick('coreSkills'), `coreSkills.${lang}`, 80),
+      openTo: pick('openTo') === undefined || pick('openTo') === null ? [] : textList(pick('openTo'), `openTo.${lang}`, 60),
+      caseStudies: list(pick('caseStudies'), `caseStudies.${lang}`, (item, w) => ({
+        title: text(item['title'], `${w}.title`, { max: 120 }),
+        context: text(item['context'], `${w}.context`, { max: 120 }),
+        problem: text(item['problem'], `${w}.problem`, { max: 400 }),
+        action: text(item['action'], `${w}.action`, { max: 500 }),
+        result: text(item['result'], `${w}.result`, { max: 300 }),
+        stack: textList(item['stack'], `${w}.stack`, 40),
+      })),
     };
   }
 
@@ -204,7 +216,7 @@ export function readProfileFile(data: unknown): ProfileFileResult {
     details: { es: cvDetails(data, 'es'), en: null },
   };
   // El inglés solo se guarda si el archivo trae alguna sección en inglés; si no, la portada en inglés usa el español
-  const hasEnglish = ['skills', 'education', 'languages', 'facts', 'availability', 'coreSkills'].some((key) => isObject(data[key]) && (data[key] as Json)['en'] !== undefined);
+  const hasEnglish = ['skills', 'education', 'languages', 'facts', 'availability', 'coreSkills', 'openTo', 'caseStudies'].some((key) => isObject(data[key]) && (data[key] as Json)['en'] !== undefined);
   if (hasEnglish) profile.details.en = cvDetails(data, 'en');
 
   return errors.length ? { ok: false, errors } : { ok: true, profile };

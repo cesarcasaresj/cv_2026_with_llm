@@ -319,6 +319,15 @@ Criterios de aceptación:
 ### HU-29: Stack principal
 - [x] En Habilidades, una fila "Stack principal" con las 6 tecnologías que más pesan (`coreSkills` en perfil.json), destacadas; dentro de cada área se resaltan las mismas y el resto queda más tenue, sin perder contraste.
 
+### HU-30: Contacto, oferta y casos (visitante)
+**Como** reclutador o cliente, **quiero** saber para qué está disponible, ver casos concretos y poder agendar una llamada, **para** decidir rápido si contactarle.
+
+Criterios de aceptación:
+- [x] En el inicio, bajo la disponibilidad, una línea "Disponible para: …" con `openTo` de perfil.json (por ejemplo full-time remoto, freelance, consultoría).
+- [x] Con `BOOKING_URL` configurada, el botón principal del inicio es "Agenda una llamada de 15 min" y se abre en otra pestaña; sin ella no aparece y nada cambia.
+- [x] Una sección "Casos" tras la experiencia, con 2 o 3 casos (`caseStudies`): problema → qué hice → resultado, con cifras cuando las hay, y el stack. Solo datos reales del CV.
+- [x] El asistente "Pregúntale a mi CV" también conoce los casos, la oferta y el enlace para agendar.
+
 ---
 
 ## 4. Requisitos transversales

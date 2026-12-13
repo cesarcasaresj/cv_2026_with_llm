@@ -49,7 +49,26 @@ export const profileFixture: Profile = {
   facts: ["7+ años en frontend", "Banca digital · 400 000+ clientes", "LLMs en producción"],
   availability: "Remoto desde LATAM · horario compatible con EE. UU.",
   coreSkills: ["Angular", "TypeScript"],
-  links: { github: 'https://github.com/ejemplo', linkedin: 'https://www.linkedin.com/in/ejemplo' },
+  openTo: ['Full-time remoto', 'Freelance', 'Consultoría'],
+  caseStudies: [
+    {
+      title: 'Modernizar sin frenar al negocio',
+      context: 'Empresa de Ejemplo · Un banco',
+      problem: 'Las aplicaciones seguían en una versión antigua y la deuda técnica frenaba las entregas.',
+      action: 'Actualicé el framework versión a versión y creé componentes reutilizables.',
+      result: 'Un 25 % más de ritmo de entrega y un 30 % menos de tiempo en bugs críticos.',
+      stack: ['Angular', 'TypeScript', 'RxJS'],
+    },
+    {
+      title: 'IA en producción',
+      context: 'Empresa de Ejemplo · Un banco',
+      problem: 'Llevar un LLM a funcionalidades reales, donde cada respuesta tiene que ser fiable.',
+      action: 'Integré un LLM con tool calling en un chatbot y en la búsqueda.',
+      result: 'Funcionalidades con IA en producción.',
+      stack: ['Angular', 'LLM'],
+    },
+  ],
+  links: { github: 'https://github.com/ejemplo', linkedin: 'https://www.linkedin.com/in/ejemplo', booking: 'https://cal.com/ejemplo/15min' },
 };
 
 export const projectsFixture: Project[] = [

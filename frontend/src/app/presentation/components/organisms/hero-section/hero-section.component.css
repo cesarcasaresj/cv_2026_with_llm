@@ -90,6 +90,19 @@
   }
 }
 
+/* "Abierto a: …" bajo la disponibilidad, alineado con el texto (no con el punto) */
+/* Bloque, no flex: en móvil la etiqueta y la lista fluyen como un solo texto */
+.hero__open-to {
+  display: block;
+  margin-top: 0.3rem;
+  padding-left: 1.1rem;
+  color: var(--color-on-night);
+}
+
+.hero__open-to-label {
+  color: var(--color-on-night-muted);
+}
+
 /* Contacto: tercer botón, más discreto que los dos principales */
 .hero__cta.hero__cta--quiet {
   padding-inline: 0.25rem;
@@ -211,6 +224,12 @@
   color: var(--color-on-night);
   font-size: 0.75rem;
   letter-spacing: 0.05em;
+}
+
+/* Si agendar es la acción principal, el asistente queda con borde y el distintivo se invierte */
+.hero__cta--ask:not(.hero__cta--primary) .hero__ai-badge {
+  background: var(--color-on-night);
+  color: var(--color-night);
 }
 
 .hero__cta:focus-visible,

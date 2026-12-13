@@ -5,6 +5,9 @@
 
 <app-experience-journey [positions]="loadedProfile()?.experience ?? null" [state]="profileState()" />
 
+<!-- Casos: problema → qué hice → resultado (HU-30) -->
+<app-case-studies [cases]="loadedProfile()?.caseStudies ?? []" />
+
 <!-- Habilidades, educación, idiomas y el PDF: el resto del CV (HU-26) -->
 <app-cv-details [profile]="loadedProfile()" [state]="profileState()" />
 

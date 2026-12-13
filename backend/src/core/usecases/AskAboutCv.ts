@@ -11,6 +11,7 @@ export const MAX_QUESTIONS_PER_CONVERSATION = 6;
 export interface PublicLinks {
   github: string | null;
   linkedin: string | null;
+  booking: string | null;
 }
 
 /** La conversación cumple las reglas: alterna visitante / asistente, empieza y termina con una pregunta. */
@@ -47,9 +48,11 @@ export function cvDocument(profile: PublicProfile, projects: Project[], links: P
   const lines = [`# ${profile.name}`, profile.headline];
   if (profile.location) lines.push(`Location: ${profile.location}`);
   if (profile.availability) lines.push(`Availability: ${profile.availability}`);
+  if (profile.openTo.length > 0) lines.push(`Open to: ${profile.openTo.join(' · ')}`);
   if (profile.facts.length > 0) lines.push(`Key facts: ${profile.facts.join(' · ')}`);
   if (links.linkedin) lines.push(`LinkedIn: ${links.linkedin}`);
   if (links.github) lines.push(`GitHub: ${links.github}`);
+  if (links.booking) lines.push(`Book a 15-minute call: ${links.booking}`);
 
   lines.push('', '## About', ...profile.about);
 
@@ -61,6 +64,14 @@ export function cvDocument(profile: PublicProfile, projects: Project[], links: P
     if (position.location) lines.push(`Location: ${position.location}`);
     if (position.description) lines.push(position.description);
     for (const highlight of position.highlights) lines.push(`- ${highlight}`);
+  }
+
+  if (profile.caseStudies.length > 0) {
+    lines.push('', '## Case studies');
+    for (const item of profile.caseStudies) {
+      lines.push('', `### ${item.title} (${item.context})`, `Problem: ${item.problem}`, `What I did: ${item.action}`, `Result: ${item.result}`);
+      if (item.stack.length > 0) lines.push(`Stack: ${item.stack.join(', ')}`);
+    }
   }
 
   if (profile.skills.length > 0) {

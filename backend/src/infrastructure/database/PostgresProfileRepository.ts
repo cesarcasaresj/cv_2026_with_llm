@@ -115,5 +115,10 @@ function cvDetails(raw: unknown): CvDetails {
     facts: Array.isArray(data.facts) ? data.facts.filter(isText) : [],
     availability: isText(data.availability) ? (data.availability as string) : null,
     coreSkills: Array.isArray(data.coreSkills) ? data.coreSkills.filter(isText) : [],
+    openTo: Array.isArray(data.openTo) ? data.openTo.filter(isText) : [],
+    caseStudies: list(
+      data.caseStudies,
+      (item) => ['title', 'context', 'problem', 'action', 'result'].every((key) => isText(item[key])) && Array.isArray(item['stack']),
+    ),
   };
 }

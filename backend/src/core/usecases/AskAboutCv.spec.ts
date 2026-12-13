@@ -21,6 +21,10 @@ const profile: Profile = {
   facts: ['7+ años'],
   availability: 'Remoto',
   coreSkills: ['Angular'],
+  openTo: ['Full-time remoto', 'Freelance'],
+  caseStudies: [
+    { title: 'Migrar sin parar', context: 'Banco', problem: 'Versión antigua.', action: 'Actualicé paso a paso.', result: '−30 % de bugs.', stack: ['Angular'] },
+  ],
 };
 
 const repo: Project = {
@@ -37,7 +41,7 @@ const repo: Project = {
   archived: false,
 };
 
-const links = { github: 'https://github.com/a', linkedin: 'https://www.linkedin.com/in/a' };
+const links = { github: 'https://github.com/a', linkedin: 'https://www.linkedin.com/in/a', booking: 'https://cal.com/a/15min' };
 
 function setup(quotaResult: QuotaExceeded | null = null, projectsFail = false) {
   const calls: { cv: string; conversation: ChatTurn[]; lang: Lang }[] = [];
@@ -100,6 +104,20 @@ describe('cvDocument (HU-24)', () => {
     expect(doc).toContain('Capa de seguridad.');
     expect(doc).toContain('- cv: TypeScript · Portafolio (https://github.com/a/cv)');
     expect(doc).toContain('LinkedIn: https://www.linkedin.com/in/a');
+  });
+
+  it('incluye la oferta, los casos y el enlace para agendar (HU-30)', () => {
+    const { summary: _summary, ...rest } = profile;
+    const doc = cvDocument({ ...rest, about: ['Uno.'] }, [], links);
+    expect(doc).toContain('Open to: Full-time remoto · Freelance');
+    expect(doc).toContain('### Migrar sin parar (Banco)');
+    expect(doc).toContain('Result: −30 % de bugs.');
+    expect(doc).toContain('Book a 15-minute call: https://cal.com/a/15min');
+  });
+
+  it('sin enlace para agendar, no lo menciona', () => {
+    const { summary: _summary, ...rest } = profile;
+    expect(cvDocument({ ...rest, about: ['Uno.'] }, [], { ...links, booking: null })).not.toContain('Book a');
   });
 });
 

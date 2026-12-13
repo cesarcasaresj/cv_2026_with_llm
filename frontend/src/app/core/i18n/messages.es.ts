@@ -58,6 +58,10 @@ export const es = {
     factsLabel: 'Datos clave',
     available: 'Disponible',
     contactCta: 'Contáctame en LinkedIn',
+    /** HU-30: para qué está disponible y la llamada para agendar. */
+    openToLabel: 'Abierto a:',
+    bookCta: 'Agenda una llamada de 15 min',
+    newTab: ' (se abre en una pestaña nueva)',
     companiesLabel: 'He trabajado con',
     blogCta: 'Leer el blog',
     profilesLabel: 'Perfiles',
@@ -113,6 +117,15 @@ export const es = {
     start: '🏁 Aquí empezó todo',
     backToPresent: 'Volver al presente',
     announce: (level: number, total: number, title: string, company: string) => `Nivel ${level} de ${total}: ${title}, ${company}`,
+  },
+
+  /** Casos destacados (HU-30): problema → qué hice → resultado. */
+  cases: {
+    title: 'Casos',
+    problem: 'El problema',
+    action: 'Qué hice',
+    result: 'Resultado',
+    stackLabel: 'Tecnologías',
   },
 
   about: {

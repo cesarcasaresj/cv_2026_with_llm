@@ -9,6 +9,7 @@ type ProfileUpdateResponse = components['schemas']['ProfileUpdate'];
 export interface ProfileLinks {
   github: string | null;
   linkedin: string | null;
+  booking: string | null;
 }
 
 /** Datos públicos de la portada (spec.md, HU-14 a HU-17). */

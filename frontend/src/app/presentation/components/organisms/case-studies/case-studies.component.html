@@ -1,0 +1,40 @@
+@if (cases().length) {
+  <section id="casos" class="cases l-container" tabindex="-1" aria-labelledby="casos-title">
+    <app-section-heading index="03" [title]="t().cases.title" headingId="casos-title" />
+
+    <ul class="cases__grid">
+      @for (item of cases(); track item.title) {
+        <li class="cases__card" appReveal>
+          <article [attr.aria-labelledby]="'caso-' + $index">
+            <p class="cases__context">{{ item.context }}</p>
+            <h3 [id]="'caso-' + $index" class="cases__title">{{ item.title }}</h3>
+
+            <dl class="cases__steps">
+              <div class="cases__step">
+                <dt class="cases__label">{{ t().cases.problem }}</dt>
+                <dd class="cases__text">{{ item.problem }}</dd>
+              </div>
+              <div class="cases__step">
+                <dt class="cases__label">{{ t().cases.action }}</dt>
+                <dd class="cases__text">{{ item.action }}</dd>
+              </div>
+              <!-- El resultado es lo que se busca de un vistazo: destacado -->
+              <div class="cases__step cases__step--result">
+                <dt class="cases__label">{{ t().cases.result }}</dt>
+                <dd class="cases__text">{{ item.result }}</dd>
+              </div>
+            </dl>
+
+            @if (item.stack.length) {
+              <ul class="cases__stack" [attr.aria-label]="t().cases.stackLabel">
+                @for (tech of item.stack; track tech) {
+                  <li class="cases__chip">{{ tech }}</li>
+                }
+              </ul>
+            }
+          </article>
+        </li>
+      }
+    </ul>
+  </section>
+}

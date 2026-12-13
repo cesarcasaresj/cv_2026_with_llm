@@ -51,6 +51,17 @@ export interface SpokenLanguage {
   level: string;
 }
 
+/** Caso breve (HU-30): problema → qué hice → resultado, con cifras cuando las hay. */
+export interface CaseStudy {
+  title: string;
+  /** Empresa o cliente, por ejemplo "Globant · BBVA Argentina". */
+  context: string;
+  problem: string;
+  action: string;
+  result: string;
+  stack: string[];
+}
+
 export interface CvDetails {
   skills: SkillGroup[];
   education: Education[];
@@ -61,6 +72,10 @@ export interface CvDetails {
   availability: string | null;
   /** Stack principal (HU-29): las habilidades que más pesan, destacadas sobre el resto. */
   coreSkills: string[];
+  /** Para qué está disponible (HU-30), por ejemplo "Full-time remoto" o "Freelance". */
+  openTo: string[];
+  /** Casos destacados (HU-30). */
+  caseStudies: CaseStudy[];
 }
 
 export const EMPTY_CV_DETAILS: CvDetails = {
@@ -70,6 +85,8 @@ export const EMPTY_CV_DETAILS: CvDetails = {
   facts: [],
   availability: null,
   coreSkills: [],
+  openTo: [],
+  caseStudies: [],
 };
 
 /** Perfil público del autor (spec.md, HU-14 y HU-15). Nunca incluye el correo ni otros datos privados. */
@@ -88,6 +105,8 @@ export interface Profile {
   facts: string[];
   availability: string | null;
   coreSkills: string[];
+  openTo: string[];
+  caseStudies: CaseStudy[];
 }
 
 export interface ProfileUpdate {
