@@ -1,0 +1,7 @@
+# Cómo informar de un fallo de seguridad en cesarcasares.com (RFC 9116)
+# How to report a security issue on cesarcasares.com
+Contact: https://github.com/cesarcasaresj/cv_2026_with_llm/security/advisories/new
+Expires: 2027-12-31T23:59:59Z
+Preferred-Languages: es, en
+Canonical: https://cesarcasares.com/.well-known/security.txt
+Policy: https://github.com/cesarcasaresj/cv_2026_with_llm/security/policy
