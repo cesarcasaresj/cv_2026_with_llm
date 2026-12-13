@@ -46,6 +46,15 @@ app.use(
 );
 
 /**
+ * security.txt (RFC 9116). express.static ignora las carpetas que empiezan por punto,
+ * así que se sirve aparte, como texto y con caché corta para que el campo Expires se renueve.
+ */
+app.get('/.well-known/security.txt', (_req, res) => {
+  res.type('text/plain').set('Cache-Control', 'public, max-age=86400');
+  res.sendFile(join(browserDistFolder, '.well-known', 'security.txt'), { dotfiles: 'allow' });
+});
+
+/**
  * Serve static files from /browser
  */
 app.use(
