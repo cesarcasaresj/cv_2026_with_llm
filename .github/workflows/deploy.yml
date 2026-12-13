@@ -69,6 +69,8 @@ jobs:
         with:
           name: release
           path: release
+          # Sin esto se descartan las carpetas con punto, como browser/.well-known (security.txt)
+          include-hidden-files: true
           retention-days: 7
 
   deploy:
