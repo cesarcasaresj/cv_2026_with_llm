@@ -50,6 +50,9 @@ export const en: Messages = {
     factsLabel: 'Key facts',
     available: 'Available',
     contactCta: 'Contact me on LinkedIn',
+    openToLabel: 'Open to:',
+    bookCta: 'Book a 15-min call',
+    newTab: ' (opens in a new tab)',
     companiesLabel: 'I have worked with',
     blogCta: 'Read the blog',
     profilesLabel: 'Profiles',
@@ -102,6 +105,14 @@ export const en: Messages = {
     start: '🏁 Where it all began',
     backToPresent: 'Back to the present',
     announce: (level: number, total: number, title: string, company: string) => `Level ${level} of ${total}: ${title}, ${company}`,
+  },
+
+  cases: {
+    title: 'Case studies',
+    problem: 'The problem',
+    action: 'What I did',
+    result: 'Result',
+    stackLabel: 'Technologies',
   },
 
   about: {

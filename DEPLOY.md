@@ -55,6 +55,8 @@ Hecho el 2026-11-22. Para repetirlo en otro VPS (plan de mudanza), como root:
    IMAGE_BASE_URL=/images/articulos
    GITHUB_USERNAME=cesarcasaresj
    LINKEDIN_PROFILE_URL=https://www.linkedin.com/in/cesarcasaresse/
+   # Opcional: enlace de Cal.com o Calendly para el botón "Agenda una llamada de 15 min" (HU-30)
+   BOOKING_URL=https://cal.com/<usuario>/15min
    # Opcional, "Pregúntale a mi CV" (HU-24): sin clave, el botón no aparece
    ANTHROPIC_API_KEY=<clave de console.anthropic.com>
    ASSISTANT_DAILY_LIMIT=100

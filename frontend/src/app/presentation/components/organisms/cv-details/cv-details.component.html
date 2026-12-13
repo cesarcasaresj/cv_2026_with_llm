@@ -1,7 +1,7 @@
 @if (state() === 'ready' && profile(); as current) {
   @if (current.skills.length || current.education.length || current.languages.length) {
     <section id="habilidades" class="cv-details l-container" tabindex="-1" aria-labelledby="habilidades-title">
-      <app-section-heading index="03" [title]="t().cv.title" headingId="habilidades-title" />
+      <app-section-heading index="04" [title]="t().cv.title" headingId="habilidades-title" />
 
       <div class="cv-details__layout">
         @if (current.skills.length) {

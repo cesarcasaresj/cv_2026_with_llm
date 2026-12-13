@@ -22,7 +22,7 @@ describe('readProfileFile', () => {
         headline: { es: 'Desarrolladora web', en: 'Web developer' },
         summary: { es: 'Uno.\n\nDos.', en: 'One.\n\nTwo.' },
         experience: null,
-        details: { es: { skills: [], education: [], languages: [], facts: [], availability: null, coreSkills: [] }, en: null },
+        details: { es: { skills: [], education: [], languages: [], facts: [], availability: null, coreSkills: [], openTo: [], caseStudies: [] }, en: null },
       },
     });
   });
@@ -95,9 +95,36 @@ describe('readProfileFile', () => {
       facts: [],
       availability: null,
       coreSkills: [],
+      openTo: [],
+      caseStudies: [],
     });
     // Con alguna sección en inglés se guarda el inglés
     expect(result.profile.details.en?.skills).toHaveLength(1);
+  });
+
+  it('lee la oferta y los casos en los dos idiomas (HU-30)', () => {
+    const study = { title: 'Migrar', context: 'Banco', problem: 'P.', action: 'A.', result: 'R.', stack: ['Angular'] };
+    const result = readProfileFile({
+      ...valid,
+      openTo: { es: ['Full-time remoto'], en: ['Full-time remote'] },
+      caseStudies: { es: [study], en: [{ ...study, title: 'Migrate' }] },
+    });
+
+    if (!result.ok) throw new Error(result.errors.join(' | '));
+    expect(result.profile.details.es.openTo).toEqual(['Full-time remoto']);
+    expect(result.profile.details.es.caseStudies).toEqual([study]);
+    expect(result.profile.details.en?.caseStudies[0].title).toBe('Migrate');
+  });
+
+  it('un caso sin resultado es un error', () => {
+    const result = readProfileFile({
+      ...valid,
+      caseStudies: { es: [{ title: 'Migrar', context: 'Banco', problem: 'P.', action: 'A.', stack: [] }] },
+    });
+
+    expect(result.ok).toBe(false);
+    if (result.ok) return;
+    expect(result.errors).toEqual([expect.stringContaining('caseStudies.es[0].result')]);
   });
 
   it('un año de estudios que no es un número es un error', () => {

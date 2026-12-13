@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: CV 2026 API
-  version: 1.12.0
+  version: 1.13.0
   description: Contrato único entre el agente de frontend y el agente de backend.
 
 servers:
@@ -952,8 +952,18 @@ components:
 
     Profile:
       type: object
-      required: [lang, name, headline, location, about, experience, links, skills, education, languages, facts, availability, coreSkills]
+      required: [lang, name, headline, location, about, experience, links, skills, education, languages, facts, availability, coreSkills, openTo, caseStudies]
       properties:
+        openTo:
+          type: array
+          description: Para qué está disponible, por ejemplo "Full-time remoto" o "Freelance" (spec.md, HU-30).
+          items:
+            type: string
+        caseStudies:
+          type: array
+          description: Casos destacados, problema → qué hizo → resultado (spec.md, HU-30).
+          items:
+            $ref: '#/components/schemas/CaseStudy'
         coreSkills:
           type: array
           description: Stack principal, destacado sobre el resto de habilidades (spec.md, HU-29).
@@ -1024,7 +1034,7 @@ components:
             $ref: '#/components/schemas/Position'
         links:
           type: object
-          required: [github, linkedin]
+          required: [github, linkedin, booking]
           properties:
             github:
               type: [string, 'null']
@@ -1032,6 +1042,32 @@ components:
             linkedin:
               type: [string, 'null']
               format: uri
+            booking:
+              type: [string, 'null']
+              format: uri
+              description: Enlace para agendar una llamada (Cal.com, Calendly…); null si no se configuró.
+
+    CaseStudy:
+      type: object
+      required: [title, context, problem, action, result, stack]
+      properties:
+        title:
+          type: string
+        context:
+          type: string
+          description: Empresa o cliente, por ejemplo "Globant · BBVA Argentina".
+        problem:
+          type: string
+        action:
+          type: string
+          description: Qué hizo el autor.
+        result:
+          type: string
+          description: Resultado, con cifras cuando las hay.
+        stack:
+          type: array
+          items:
+            type: string
 
     Project:
       type: object

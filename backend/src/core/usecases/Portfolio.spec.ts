@@ -62,6 +62,8 @@ describe('GetProfile', () => {
         facts: [],
         availability: null,
         coreSkills: [],
+        openTo: [],
+        caseStudies: [],
         location: null,
         summary: 'Uno.\n\nDos.',
         experience: [
@@ -84,7 +86,7 @@ describe('GetProfile en otro idioma (HU-18)', () => {
     const repository: ProfileRepository = {
       getProfile: async (lang) => {
         asked.push(lang);
-        return { lang, name: 'Persona', headline: 'Developer', location: null, summary: 'One.', experience: [], skills: [], education: [], languages: [], facts: [], availability: null, coreSkills: [] };
+        return { lang, name: 'Persona', headline: 'Developer', location: null, summary: 'One.', experience: [], skills: [], education: [], languages: [], facts: [], availability: null, coreSkills: [], openTo: [], caseStudies: [] };
       },
       listUpdates: async () => [],
     };

@@ -115,6 +115,8 @@ async function start(): Promise<void> {
   const links = {
     github: githubUsername ? `https://github.com/${encodeURIComponent(githubUsername)}` : null,
     linkedin: optionalHttpsUrl('LINKEDIN_PROFILE_URL'),
+    // Agenda de llamadas (Cal.com, Calendly…) para el botón principal de contacto (HU-30)
+    booking: optionalHttpsUrl('BOOKING_URL'),
   };
 
   // "Pregúntale a mi CV" (spec.md, HU-24): opcional. Sin clave de la API de Claude, la portada no muestra el botón

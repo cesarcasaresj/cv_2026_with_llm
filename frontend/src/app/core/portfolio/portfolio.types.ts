@@ -2,6 +2,7 @@ import type { components } from '../api/generated';
 
 export type Profile = components['schemas']['Profile'];
 export type Position = components['schemas']['Position'];
+export type CaseStudy = components['schemas']['CaseStudy'];
 export type Project = components['schemas']['Project'];
 export type ProfileUpdate = components['schemas']['ProfileUpdate'];
 

@@ -40,19 +40,34 @@
             </p>
           }
 
+          <!-- Para qué está disponible (HU-30): full-time, freelance, consultoría -->
+          @if (current.openTo.length) {
+            <p class="hero__availability hero__open-to">
+              <span class="hero__open-to-label">{{ t().hero.openToLabel }}</span>
+              {{ current.openTo.join(' · ') }}
+            </p>
+          }
+
           <div class="hero__actions">
+            <!-- Con agenda configurada (HU-30), es la acción principal: hablar 15 minutos -->
+            @if (current.links.booking; as booking) {
+              <a class="hero__cta hero__cta--primary" [href]="booking" target="_blank" rel="noopener">
+                {{ t().hero.bookCta }}<span class="cdk-visually-hidden">{{ t().hero.newTab }}</span>
+              </a>
+            }
             @if (assistant.available()) {
               <button
                 #askButton
                 type="button"
-                class="hero__cta hero__cta--primary hero__cta--ask"
+                class="hero__cta hero__cta--ask"
+                [class.hero__cta--primary]="!current.links.booking"
                 (click)="assistant.open.set(true)"
               >
                 <span class="hero__ai-badge" aria-hidden="true">IA</span>
                 {{ t().hero.askCta }}
               </button>
             }
-            <a class="hero__cta" [class.hero__cta--primary]="!assistant.available()" [href]="pdfUrl" download>
+            <a class="hero__cta" [class.hero__cta--primary]="!assistant.available() && !current.links.booking" [href]="pdfUrl" download>
               <span aria-hidden="true">↓</span>&nbsp;{{ t().cv.download }}
             </a>
             @if (current.links.linkedin) {

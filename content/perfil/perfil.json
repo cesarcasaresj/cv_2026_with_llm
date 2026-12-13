@@ -400,6 +400,102 @@
     "es": "Remoto desde LATAM · horario compatible con EE. UU.",
     "en": "Remote from LATAM · US time-zone overlap"
   },
+  "openTo": {
+    "es": [
+      "Full-time remoto",
+      "Contratos freelance",
+      "Consultoría Angular + IA"
+    ],
+    "en": [
+      "Full-time remote",
+      "Freelance contracts",
+      "Angular + AI consulting"
+    ]
+  },
+  "caseStudies": {
+    "es": [
+      {
+        "title": "Modernizar Angular sin frenar la banca",
+        "context": "Globant · BBVA Argentina",
+        "problem": "Las aplicaciones de banca digital, con más de 400 000 clientes, seguían en Angular v8: la deuda técnica frenaba las entregas y los bugs de prioridad alta tardaban en resolverse.",
+        "action": "Actualicé las aplicaciones de Angular v8 a v22, versión a versión, adaptando la funcionalidad en cada salto para no romper nada en producción. Creé componentes reutilizables y mejoré el refinamiento con negocio y QA.",
+        "result": "Entre un 20 y un 30 % más de ritmo de entrega y un 30 % menos de tiempo para resolver los bugs de prioridad alta, sin dejar deuda técnica.",
+        "stack": [
+          "Angular",
+          "TypeScript",
+          "RxJS"
+        ]
+      },
+      {
+        "title": "IA generativa en producción en un banco",
+        "context": "Globant · BBVA Argentina",
+        "problem": "Llevar LLMs a funcionalidades reales de una banca digital con más de 400 000 clientes, donde cada respuesta tiene que ser fiable.",
+        "action": "Integré Gemini (Google) en funcionalidades en producción: chatbots con IA, búsqueda inteligente y automatización de acciones del usuario mediante tool/function calling.",
+        "result": "Funcionalidades con IA en producción, dentro de la plataforma que usan más de 400 000 clientes.",
+        "stack": [
+          "Angular",
+          "TypeScript",
+          "Gemini",
+          "Tool calling"
+        ]
+      },
+      {
+        "title": "Teleconsulta para Movistar",
+        "context": "Indra · Movistar",
+        "problem": "La plataforma de teleconsulta necesitaba funcionalidades nuevas y un código más mantenible, sin cortar el servicio.",
+        "action": "Desarrollé funcionalidades nuevas, refactoricé y creé bibliotecas compartidas. Lideré los despliegues y las migraciones de software.",
+        "result": "Despliegues y migraciones con el mínimo tiempo de inactividad.",
+        "stack": [
+          "Vue.js",
+          "PHP/Laravel",
+          "Node.js",
+          "PostgreSQL",
+          "Redis"
+        ]
+      }
+    ],
+    "en": [
+      {
+        "title": "Modernizing Angular without slowing the bank down",
+        "context": "Globant · BBVA Argentina",
+        "problem": "The digital-banking apps, serving 400K+ customers, were stuck on Angular v8: technical debt slowed delivery and high-priority bugs took too long to fix.",
+        "action": "Upgraded the apps from Angular v8 to v22 one major version at a time, adapting features at each step so nothing broke in production. Built reusable components and tightened refinement with business and QA.",
+        "result": "20–30% faster feature delivery and 30% less time to resolve high-priority bugs, with no technical debt left behind.",
+        "stack": [
+          "Angular",
+          "TypeScript",
+          "RxJS"
+        ]
+      },
+      {
+        "title": "Generative AI in production at a bank",
+        "context": "Globant · BBVA Argentina",
+        "problem": "Bring LLMs into real features of a digital bank with 400K+ customers, where every answer has to be reliable.",
+        "action": "Integrated Google Gemini into production features: AI chatbots, intelligent search and automation of user actions via tool/function calling.",
+        "result": "AI features live in production, inside the platform used by 400K+ customers.",
+        "stack": [
+          "Angular",
+          "TypeScript",
+          "Gemini",
+          "Tool calling"
+        ]
+      },
+      {
+        "title": "Telehealth for Movistar",
+        "context": "Indra · Movistar",
+        "problem": "The telehealth platform needed new features and a more maintainable codebase, without interrupting the service.",
+        "action": "Built new features, refactored the code and created shared libraries. Led software deployments and migrations.",
+        "result": "Deployments and migrations with minimal downtime.",
+        "stack": [
+          "Vue.js",
+          "PHP/Laravel",
+          "Node.js",
+          "PostgreSQL",
+          "Redis"
+        ]
+      }
+    ]
+  },
   "coreSkills": {
     "es": [
       "Angular (v8–v22)",
