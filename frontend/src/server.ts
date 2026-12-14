@@ -62,6 +62,11 @@ app.use(
     maxAge: '1y',
     index: false,
     redirect: false,
+    // Los JS y CSS llevan un hash en el nombre: un año está bien. El PDF del CV y la imagen para compartir
+    // conservan su nombre al cambiar, así que caducan en una hora (también en la caché de Cloudflare)
+    setHeaders: (res, filePath) => {
+      if (/[\\/](cv|og)[\\/]/.test(filePath)) res.setHeader('Cache-Control', 'public, max-age=3600');
+    },
   }),
 );
 
