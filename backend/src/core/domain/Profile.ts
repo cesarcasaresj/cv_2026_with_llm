@@ -89,7 +89,8 @@ export const EMPTY_CV_DETAILS: CvDetails = {
   caseStudies: [],
 };
 
-/** Perfil público del autor (spec.md, HU-14 y HU-15). Nunca incluye el correo ni otros datos privados. */
+/** Perfil público del autor (spec.md, HU-14 y HU-15). Nunca incluye el correo de la cuenta ni otros datos privados
+ * (el correo público de contacto, CONTACT_EMAIL, es un alias aparte y va en los enlaces). */
 export interface Profile {
   /** Idioma en que vienen los textos; el base si se pidió otro y no hay traducción. */
   lang: Lang;

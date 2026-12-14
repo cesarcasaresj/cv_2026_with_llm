@@ -22,7 +22,7 @@ export const SinLienzo: Story = {
 };
 
 export const SinEnlaces: Story = {
-  args: { state: 'ready', profile: { ...profileFixture, location: null, links: { github: null, linkedin: null, booking: null } }, scene: false },
+  args: { state: 'ready', profile: { ...profileFixture, location: null, links: { github: null, linkedin: null, booking: null, email: null } }, scene: false },
 };
 
 export const Cargando: Story = {

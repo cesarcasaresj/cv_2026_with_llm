@@ -58,6 +58,17 @@ function optionalHttpsUrl(name: string): string | null {
   return value;
 }
 
+/** Correo público de contacto (un alias como contacto@dominio), nunca el de la cuenta del autor. */
+function optionalEmail(name: string): string | null {
+  const value = process.env[name]?.trim();
+  if (!value) return null;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+    console.warn(`${name} no es un correo válido; se ignora`);
+    return null;
+  }
+  return value;
+}
+
 function requiredEnv(name: string): string {
   // trim(): un espacio pegado sin querer en el panel del hosting no debe romper una URL
   const value = process.env[name]?.trim();
@@ -117,6 +128,8 @@ async function start(): Promise<void> {
     linkedin: optionalHttpsUrl('LINKEDIN_PROFILE_URL'),
     // Agenda de llamadas (Cal.com, Calendly…) para el botón principal de contacto (HU-30)
     booking: optionalHttpsUrl('BOOKING_URL'),
+    // Correo público de contacto (HU-30): un alias que reenvía al buzón real, no el correo de la cuenta
+    email: optionalEmail('CONTACT_EMAIL'),
   };
 
   // "Pregúntale a mi CV" (spec.md, HU-24): opcional. Sin clave de la API de Claude, la portada no muestra el botón

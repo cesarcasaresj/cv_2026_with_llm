@@ -103,6 +103,12 @@
   color: var(--color-on-night-muted);
 }
 
+.hero__email {
+  margin: 1rem 0 0;
+  color: var(--color-on-night-muted);
+  overflow-wrap: anywhere;
+}
+
 /* Contacto: tercer botón, más discreto que los dos principales */
 .hero__cta.hero__cta--quiet {
   padding-inline: 0.25rem;

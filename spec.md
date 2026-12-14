@@ -327,6 +327,7 @@ Criterios de aceptación:
 - [x] Con `BOOKING_URL` configurada, el botón principal del inicio es "Agenda una llamada de 15 min" y se abre en otra pestaña; sin ella no aparece y nada cambia.
 - [x] Una sección "Casos" tras la experiencia, con 2 o 3 casos (`caseStudies`): problema → qué hice → resultado, con cifras cuando las hay, y el stack. Solo datos reales del CV.
 - [x] El asistente "Pregúntale a mi CV" también conoce los casos, la oferta y el enlace para agendar.
+- [x] Con `CONTACT_EMAIL` configurado, el correo se ve en el inicio como enlace `mailto:`. Es un alias público (Cloudflare Email Routing) que reenvía al buzón real: el correo de la cuenta del autor nunca se publica.
 
 ---
 

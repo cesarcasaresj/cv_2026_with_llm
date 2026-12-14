@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: CV 2026 API
-  version: 1.13.0
+  version: 1.14.0
   description: Contrato único entre el agente de frontend y el agente de backend.
 
 servers:
@@ -1034,7 +1034,7 @@ components:
             $ref: '#/components/schemas/Position'
         links:
           type: object
-          required: [github, linkedin, booking]
+          required: [github, linkedin, booking, email]
           properties:
             github:
               type: [string, 'null']
@@ -1046,6 +1046,10 @@ components:
               type: [string, 'null']
               format: uri
               description: Enlace para agendar una llamada (Cal.com, Calendly…); null si no se configuró.
+            email:
+              type: [string, 'null']
+              format: email
+              description: Correo público de contacto (un alias, nunca el de la cuenta del autor); null si no se configuró.
 
     CaseStudy:
       type: object

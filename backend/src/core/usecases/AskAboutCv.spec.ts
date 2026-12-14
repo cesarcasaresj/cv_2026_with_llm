@@ -41,7 +41,7 @@ const repo: Project = {
   archived: false,
 };
 
-const links = { github: 'https://github.com/a', linkedin: 'https://www.linkedin.com/in/a', booking: 'https://cal.com/a/15min' };
+const links = { github: 'https://github.com/a', linkedin: 'https://www.linkedin.com/in/a', booking: 'https://cal.com/a/15min', email: 'contacto@ejemplo.com' };
 
 function setup(quotaResult: QuotaExceeded | null = null, projectsFail = false) {
   const calls: { cv: string; conversation: ChatTurn[]; lang: Lang }[] = [];
@@ -113,11 +113,12 @@ describe('cvDocument (HU-24)', () => {
     expect(doc).toContain('### Migrar sin parar (Banco)');
     expect(doc).toContain('Result: −30 % de bugs.');
     expect(doc).toContain('Book a 15-minute call: https://cal.com/a/15min');
+    expect(doc).toContain('Email: contacto@ejemplo.com');
   });
 
-  it('sin enlace para agendar, no lo menciona', () => {
+  it('sin agenda ni correo de contacto, no los menciona', () => {
     const { summary: _summary, ...rest } = profile;
-    expect(cvDocument({ ...rest, about: ['Uno.'] }, [], { ...links, booking: null })).not.toContain('Book a');
+    expect(cvDocument({ ...rest, about: ['Uno.'] }, [], { ...links, booking: null, email: null })).not.toMatch(/Book a|Email:/);
   });
 });
 
