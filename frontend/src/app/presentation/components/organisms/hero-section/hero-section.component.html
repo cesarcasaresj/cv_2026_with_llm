@@ -77,6 +77,14 @@
             }
           </div>
 
+          <!-- Correo visible (HU-30): el reclutador lo copia sin abrir nada -->
+          @if (current.links.email; as email) {
+            <p class="hero__email">
+              {{ t().hero.emailLabel }}
+              <a class="hero__social-link" [href]="'mailto:' + email">{{ email }}</a>
+            </p>
+          }
+
           @if (companies().length) {
             <p class="hero__companies">
               <span class="hero__companies-label">{{ t().hero.companiesLabel }}</span>

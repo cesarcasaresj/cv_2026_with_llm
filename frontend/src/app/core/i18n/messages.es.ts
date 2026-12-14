@@ -61,6 +61,7 @@ export const es = {
     /** HU-30: para qué está disponible y la llamada para agendar. */
     openToLabel: 'Abierto a:',
     bookCta: 'Agenda una llamada de 15 min',
+    emailLabel: 'O escríbeme a',
     newTab: ' (se abre en una pestaña nueva)',
     companiesLabel: 'He trabajado con',
     blogCta: 'Leer el blog',

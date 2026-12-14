@@ -68,7 +68,7 @@ export const profileFixture: Profile = {
       stack: ['Angular', 'LLM'],
     },
   ],
-  links: { github: 'https://github.com/ejemplo', linkedin: 'https://www.linkedin.com/in/ejemplo', booking: 'https://cal.com/ejemplo/15min' },
+  links: { github: 'https://github.com/ejemplo', linkedin: 'https://www.linkedin.com/in/ejemplo', booking: 'https://cal.com/ejemplo/15min', email: 'contacto@ejemplo.com' },
 };
 
 export const projectsFixture: Project[] = [

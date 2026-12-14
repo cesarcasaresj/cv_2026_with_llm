@@ -52,6 +52,7 @@ export const en: Messages = {
     contactCta: 'Contact me on LinkedIn',
     openToLabel: 'Open to:',
     bookCta: 'Book a 15-min call',
+    emailLabel: 'Or email me at',
     newTab: ' (opens in a new tab)',
     companiesLabel: 'I have worked with',
     blogCta: 'Read the blog',

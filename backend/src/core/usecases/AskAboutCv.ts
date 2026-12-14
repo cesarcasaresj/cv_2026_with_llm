@@ -12,6 +12,7 @@ export interface PublicLinks {
   github: string | null;
   linkedin: string | null;
   booking: string | null;
+  email: string | null;
 }
 
 /** La conversación cumple las reglas: alterna visitante / asistente, empieza y termina con una pregunta. */
@@ -52,6 +53,7 @@ export function cvDocument(profile: PublicProfile, projects: Project[], links: P
   if (profile.facts.length > 0) lines.push(`Key facts: ${profile.facts.join(' · ')}`);
   if (links.linkedin) lines.push(`LinkedIn: ${links.linkedin}`);
   if (links.github) lines.push(`GitHub: ${links.github}`);
+  if (links.email) lines.push(`Email: ${links.email}`);
   if (links.booking) lines.push(`Book a 15-minute call: ${links.booking}`);
 
   lines.push('', '## About', ...profile.about);
